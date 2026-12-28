@@ -6,7 +6,7 @@
 - **ERP & Accounting Walkthrough Video:** [youtu.be/HxCdlWPBNX4](https://youtu.be/HxCdlWPBNX4)
 - **Live ERP Sandbox:** [management.asamdb.com](https://management.asamdb.com) *(demo login & 2-minute tour on the portfolio page)*
 - **LinkedIn:** [linkedin.com/in/aenurofiq](https://linkedin.com/in/aenurofiq)
-- **Email:** `aenurofiq@yahoo.com` · Bekasi, Indonesia (Remote APAC & Global)
+- **Email:** `a3nurofiq@gmail.com` · Bekasi, Indonesia (Remote APAC & Global)
 
 ---
 
